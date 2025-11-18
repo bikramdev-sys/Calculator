@@ -22,7 +22,7 @@ float div(float x,float y){
 }
 int main(){
 	int inp;
-	cout<<"SIMPLE CALCULATOR MADE BY BIKRAM WITH LOVE"<<endl;
+	cout<<"SIMPLE CALCULATOR MADE BY BIKRAM"<<endl;
 	cout<<"CHOSE NUMBER FOR OPERATOR \n1 FOR SUM\n2 FOR MULTIPLICATION\n3 FOR SUBTRACTION\n4 FOR DIVISON"<<endl<<"ENTER:";
 	cin>>inp;
 	int n,m;
@@ -53,3 +53,4 @@ else{
 }
 	return 0;
 }
+
